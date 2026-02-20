@@ -1,15 +1,17 @@
-class Monster(object):
-    eats = 'food'
+"""Basic monster model used in small examples/tests."""
 
-    #methods
-    def __init__(self,name):
+
+class Monster:
+    eats = "food"
+
+    def __init__(self, name: str) -> None:
         self.name = name
 
-    def speak(self):
-        print(self.name + ' speaks')
+    def speak(self) -> None:
+        print(f"{self.name} speaks")
 
-    def eat(self, meal):
+    def eat(self, meal: str) -> None:
         if meal == self.eats:
-            print('yum')
+            print("yum")
         else:
-                print('blech')
+            print("blech")
